@@ -1,0 +1,59 @@
+:root {
+  --bg: #14181c;
+  --panel: #1c2126;
+  --card: #262d33;
+  --card-row: #2d353b;
+  --card-hl: #354a50;
+  --line: rgba(255, 255, 255, 0.06);
+  --text: #e4e8eb;
+  --muted: #8a949c;
+  --dim: #5c666e;
+  --teal: #6fd6ea;
+  --blue: #4aa3ff;
+  --orange: #f2703c;
+  --red: #ff4e3a;
+  --font: 'Lexend', system-ui, 'Segoe UI', sans-serif;
+  /* Tells the browser the page is dark, so its own parts (scroll bars, date pickers) are drawn dark too. The light
+     theme says "light" in theme.css. Without this, lists that scroll showed a white scroll bar. */
+  color-scheme: dark;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* Slim scroll bars in the portal's own greys, in both themes. */
+  scrollbar-width: thin;
+  scrollbar-color: var(--n-7) transparent;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+/* Phones zoom in on a text box with text under 16 px when it is tapped (and stay zoomed, so the page slides sideways).
+   On phone-sized screens every box gets 16 px: the sign-in page, the phone app, the desktop site on a phone.
+   Computer screens are unchanged. */
+@media (max-width: 760px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}

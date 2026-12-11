@@ -1,0 +1,83 @@
+/* Theme colours: a short scale named by what each colour is for. Dark values are the defaults; the light theme
+   redefines every one. Toggled by data-theme="light" on <html> (see theme.ts).
+   n-0 … n-9 are the surfaces and borders from the page background up; t-* is text; tint-* are tinted surfaces;
+   the rest are status and accent colours. The page-level colours (--bg, --panel, --text …) are in index.css. */
+:root {
+  --ink: 255, 255, 255; /* overlays and hairlines: white on dark */
+  --n-0: #0e1215;
+  --n-1: #14181c;
+  --n-2: #1b2025;
+  --n-3: #1f262b;
+  --n-4: #262d32;
+  --n-5: #2c3338;
+  --n-6: #353d44;
+  --n-7: #485158;
+  --n-8: #4a535a;
+  --n-9: #6b757d;
+  --t-strong: #ffffff;
+  --t-main: #e4e8eb;
+  --t-soft: #c9d0d5;
+  --tint-teal-1: #2b393e;
+  --tint-teal-2: #36494f;
+  --tint-teal-3: #415b62;
+  --tint-warm: #3a2e2a;
+  --green: #3ddc84;
+  --green-soft: #a6f0c6;
+  --cyan: #9cf0ff;
+  --cyan-text: #b4ebf5;
+  --cyan-pale: #e2f7fb;
+  --blue-pale: #cfe5ff;
+  --amber: #f3a052;
+  --amber-soft: #f3c08a;
+  --yellow: #f3c45a;
+  --orange-soft: #ffb08a;
+  --red-soft: #ff8a7a;
+  --red-text: #ffb0a6;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --ink: 15, 23, 42; /* overlays and hairlines: slate on light */
+  --bg: #eef1f5;
+  --panel: #ffffff;
+  --card: #f3f5f8;
+  --card-row: #e9edf2;
+  --card-hl: #dbeff4;
+  --line: rgba(15, 23, 42, 0.09);
+  --text: #18212a;
+  --muted: #5b6875;
+  --dim: #8a96a1;
+  --teal: #0e8aa3;
+  --blue: #1f6fd1;
+  --orange: #d0561f;
+  --red: #d93a28;
+  --n-0: #fdfefe;
+  --n-1: #fefefe;
+  --n-2: #f9fafa;
+  --n-3: #f5f7f8;
+  --n-4: #f1f3f4;
+  --n-5: #edeff1;
+  --n-6: #e6e9eb;
+  --n-7: #d9dde0;
+  --n-8: #a7b0b7;
+  --n-9: #8a939b;
+  --t-strong: #1f1f1f;
+  --t-main: #21282d;
+  --t-soft: #374147;
+  --tint-teal-1: #eaeff0;
+  --tint-teal-2: #e0e7ea;
+  --tint-teal-3: #d5e0e3;
+  --tint-warm: #f1edec;
+  --green: #189750;
+  --green-soft: #157a43;
+  --cyan: #00d8ff;
+  --cyan-text: #0b6f84;
+  --cyan-pale: #3fcee9;
+  --blue-pale: #1f86ff;
+  --amber: #c16209;
+  --amber-soft: #db7911;
+  --yellow: #c58b0a;
+  --orange-soft: #f44f00;
+  --red-soft: #ea1c00;
+  --red-text: #b8321f;
+}
